@@ -17,24 +17,34 @@ Now I'm building local AI assistants, research workflows, and practical desktop 
 
 ## Selected work
 
-Five projects that show where I'm heading: AI tooling, research workflows, and practical desktop software. Open a card for the code, setup, and implementation details.
-
-<p align="center">
-  <a href="https://github.com/OmarShemis/general-mcp-toolkit"><img src="assets/general-mcp-toolkit.svg" alt="General MCP Toolkit — 27 tools for files, web research, PDFs, commands, and Windows desktop automation" width="860"></a>
-</p>
-
-**[General MCP Toolkit](https://github.com/OmarShemis/general-mcp-toolkit)** gives MCP-compatible AI clients 27 tools for files, web search, PDF reading, command execution, and Windows desktop automation. Built with Python and FastMCP, it includes atomic file replacements, fractional waits, and regression tests. Desktop automation uses Windows-MCP and runs on the Windows computer hosting the server.
+Six projects that show where I'm heading: AI tooling, research workflows, document retrieval, and practical desktop software. Open a card for the code, setup, and implementation details.
 
 <p align="center">
   <a href="https://github.com/OmarShemis/researchgraph"><img src="assets/researchgraph-card.svg" alt="ResearchGraph — Plan → Research → Analyze → Review → Write" width="420"></a>
-  <a href="https://github.com/OmarShemis/notemate"><img src="assets/notemate-card.svg" alt="NoteMate — Your notes. A local model. Useful tools." width="420"></a>
+  <a href="https://github.com/OmarShemis/general-mcp-toolkit"><img src="assets/general-mcp-card.svg" alt="General MCP Toolkit — Files, web, PDFs, commands, and desktop tools" width="420"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/OmarShemis/hybrid-rag-reranking"><img src="assets/hybrid-rag-card.svg" alt="Hybrid RAG — Document search with optional reranking and citations" width="420"></a>
   <a href="https://github.com/OmarShemis/invoice-generator"><img src="assets/invoice-generator.svg" alt="Invoice Generator — Customer details → PDF invoice" width="420"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/OmarShemis/notemate"><img src="assets/notemate-card.svg" alt="NoteMate — Your notes. A local model. Useful tools." width="420"></a>
   <a href="https://github.com/OmarShemis/dictionary-app"><img src="assets/dictionary-app.svg" alt="Dictionary App — Words, definitions, and examples." width="420"></a>
 </p>
 
-**[ResearchGraph](https://github.com/OmarShemis/researchgraph)** provides a Streamlit research chat powered by LangGraph, Deep Agents, a local LLM, and tools from an external MCP server, including Tavily search. Its workflow plans, researches, analyzes, reviews, and writes, with a conditional loop for additional research. **[NoteMate](https://github.com/OmarShemis/notemate)** explores local AI with Pydantic AI, persistent notes, and bounded arithmetic tools.
+**[ResearchGraph](https://github.com/OmarShemis/researchgraph)** provides a Streamlit research chat powered by LangGraph, Deep Agents, a local LLM, and tools from an external MCP server, including Tavily search. Its workflow plans, researches, analyzes, reviews, and writes, with a conditional loop for additional research.
 
-**[Invoice Generator](https://github.com/OmarShemis/invoice-generator)** turns customer details into single-item PDF invoices with decimal calculations and input validation. **[Dictionary App](https://github.com/OmarShemis/dictionary-app)** looks up English words through a desktop interface with background API requests.
+**[General MCP Toolkit](https://github.com/OmarShemis/general-mcp-toolkit)** gives MCP-compatible AI clients 27 tools for files, web search, PDF reading, command execution, and Windows desktop automation. Built with Python and FastMCP, it includes atomic file replacements, fractional waits, and regression tests. Desktop automation uses Windows-MCP and runs on the Windows computer hosting the server.
+
+**[Hybrid RAG](https://github.com/OmarShemis/hybrid-rag-reranking)** combines local BGE-M3 embeddings with BM25 keyword search, rank fusion, optional LLM reranking, and source-quote checks. A FastAPI endpoint returns cited answers using a vLLM chat model.
+
+**[Invoice Generator](https://github.com/OmarShemis/invoice-generator)** turns customer details into single-item PDF invoices with decimal calculations and input validation.
+
+**[NoteMate](https://github.com/OmarShemis/notemate)** explores local AI with Pydantic AI, persistent notes, and bounded arithmetic tools.
+
+**[Dictionary App](https://github.com/OmarShemis/dictionary-app)** looks up English words through a desktop interface with background API requests.
 
 ### Small tools, useful jobs
 
